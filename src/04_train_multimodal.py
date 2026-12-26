@@ -36,7 +36,11 @@ TEXT_BATCH = 64
 
 
 def snapshot(source):
-    if source.resolve() != CHECKPOINT.resolve():
+    if not source.exists():
+        from huggingface_hub import snapshot_download
+        CHECKPOINT.mkdir(parents=True, exist_ok=True)
+        snapshot_download(repo_id=MODEL_ID, revision=REVISION, local_dir=CHECKPOINT, allow_patterns=list(SOURCE_FILES))
+    elif source.resolve() != CHECKPOINT.resolve():
         CHECKPOINT.mkdir(parents=True, exist_ok=True)
         for name in SOURCE_FILES:
             temporary = CHECKPOINT / f"{name}.tmp"

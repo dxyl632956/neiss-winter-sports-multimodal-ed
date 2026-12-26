@@ -297,8 +297,10 @@ def main():
     processed = ROOT / "data/processed"
     if args.narrative_format_audit:
         multimodal = import_module("04_train_multimodal")
-        checkpoint = multimodal.tab.LEGACY_RUN / "Bio_ClinicalBERT"
-        tokenizer = multimodal.AutoTokenizer.from_pretrained(checkpoint, local_files_only=True, use_fast=True)
+        checkpoint = next((p for p in (multimodal.CHECKPOINT, multimodal.tab.LEGACY_RUN / "Bio_ClinicalBERT") if p.exists()), None)
+        tokenizer = (multimodal.AutoTokenizer.from_pretrained(checkpoint, local_files_only=True, use_fast=True)
+                     if checkpoint is not None
+                     else multimodal.AutoTokenizer.from_pretrained(multimodal.MODEL_ID, revision=multimodal.REVISION, use_fast=True))
         cohort = pd.concat([pd.read_parquet(processed / f"neiss_{split}.parquet", columns=["Narrative_1_clean", "Year"])
                             for split in AUDIT_QUOTAS], ignore_index=True)
         audit = narrative_format_audit(cohort, tokenizer, multimodal.MAX_TOKENS)
@@ -309,9 +311,12 @@ def main():
     cohort = pd.read_parquet(processed / "neiss_ingested.parquet", engine="pyarrow")
     manifest = pd.read_csv(ROOT / "docs/g1_ingestion_audit.csv", dtype={"sha256": "string"}).set_index("year")
     raw = source_narratives(args.raw_dir, cohort, manifest)
-    before = pd.read_parquet(processed / "neiss_clean.parquet", columns=[ID, "Narrative_1_clean"]).set_index(ID)
-    old_log = pd.read_csv(ROOT / "docs/leakage_scrub_log.csv")
-    prior_sample = pd.read_csv(ROOT / "docs/leakage_audit_sample.csv", dtype={ID: "string"}).set_index(ID)
+    clean_path = processed / "neiss_clean.parquet"
+    log_path = ROOT / "docs/leakage_scrub_log.csv"
+    sample_path = ROOT / "docs/leakage_audit_sample.csv"
+    before = pd.read_parquet(clean_path, columns=[ID, "Narrative_1_clean"]).set_index(ID) if clean_path.exists() else None
+    old_log = pd.read_csv(log_path) if log_path.exists() else None
+    prior_sample = pd.read_csv(sample_path, dtype={ID: "string"}).set_index(ID) if sample_path.exists() else None
     broad_obs = re.compile(r"\bobs\w*\b")
     observation = re.compile(r"obs(?:'?[dt]|v|tn|erv\w*)?\Z")
     false_hits = raw.map(lambda text: [term for term in broad_obs.findall(normalize(text)) if not observation.fullmatch(term)])
@@ -330,23 +335,31 @@ def main():
     from collections import Counter
     from datetime import datetime, timezone
 
-    previous = before.loc[cohort[ID], "Narrative_1_clean"].reset_index(drop=True)
-    row_delta = clean.ne(previous)
-    changed_ids = set(cohort.loc[row_delta, ID])
     slots = cohort[ingest.PRODUCT_FIELDS]
     multi_sport = slots.apply(lambda row: len(set(row.dropna()) & set(ingest.PRODUCTS)) >= 2, axis=1)
     ski = cohort["Sport"].eq("Snow skiing")
     snowshoe = raw.str.contains(r"\bsnowshoe\w*", case=False, regex=True)
-    if len(prior_sample) != 200 or not set(prior_sample.index).issubset(set(cohort[ID])):
-        raise ValueError("The original audit sample could not be reconciled")
     previous_audit = ROOT / "outputs/tables/table_s2d_locking_and_rule_audit.csv"
-    before_redacted = int(old_log.redacted.sum())
-    if previous_audit.exists() and not row_delta.any():
+    if before is not None and old_log is not None and prior_sample is not None:
+        previous = before.loc[cohort[ID], "Narrative_1_clean"].reset_index(drop=True)
+        row_delta = clean.ne(previous)
+        changed_ids = set(cohort.loc[row_delta, ID])
+        if len(prior_sample) != 200 or not set(prior_sample.index).issubset(set(cohort[ID])):
+            raise ValueError("The original audit sample could not be reconciled")
+        before_redacted = int(old_log.redacted.sum())
+        if previous_audit.exists() and not row_delta.any():
+            prior = pd.read_csv(previous_audit).iloc[0]
+            before_redacted = int(prior.previous_redacted)
+            changed_n, changed_audit = int(prior.changed_n), int(prior.changed_audit_n)
+        else:
+            changed_n, changed_audit = len(changed_ids), len(changed_ids & set(prior_sample.index))
+    elif previous_audit.exists():
         prior = pd.read_csv(previous_audit).iloc[0]
         before_redacted = int(prior.previous_redacted)
         changed_n, changed_audit = int(prior.changed_n), int(prior.changed_audit_n)
     else:
-        changed_n, changed_audit = len(changed_ids), len(changed_ids & set(prior_sample.index))
+        before_redacted = int(log.redacted.sum())
+        changed_n, changed_audit = 0, 0
     audit = pd.DataFrame([{"timestamp_utc": datetime.now(timezone.utc).isoformat(), "n": len(cohort),
         "previous_redacted": before_redacted, "current_redacted": int(log.redacted.sum()), "changed_n": changed_n,
         "changed_audit_n": changed_audit, "old_obs_false_hit_records": int(false_hits.map(bool).sum()),

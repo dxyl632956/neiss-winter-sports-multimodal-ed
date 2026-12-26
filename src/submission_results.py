@@ -250,12 +250,14 @@ def paragraphs():
 
     return {
         "abstract_methods": (
-            f"We analyzed {count(all_visits, 'n')} archived NEISS winter-sport ED visits, developing models in 2016–2022 "
+            f"We analyzed {count(all_visits, 'n')} archived US NEISS ED visits for snow skiing, snowboarding, ice skating, and ice hockey, "
+            f"developing models with stratified fivefold cross-validation and Platt calibration in 2016–2022 "
             f"({count(development, 'n')} visits, {count(development, 'events')} events) and re-evaluating the 2023–2025 temporal cohort "
             f"({count(primary, 'n')} visits, {count(primary, 'events')} events). Non-routine disposition comprised admission, transfer, "
-            "observation, or fatality versus treated-and-released discharge. The primary fusion model combined 64 principal components "
-            "of frozen Bio_ClinicalBERT embeddings with coded covariates excluding recorded race. We compared it with coded-only models "
-            "using paired DeLong tests and 2,000 hospital PSU bootstrap resamples."
+            "observation, or fatality versus treated-and-released discharge. The primary LightGBM fusion model (Fusion-A) combined 64 principal "
+            "components of frozen Bio_ClinicalBERT embeddings with seven coded predictors (age, sex, sport, primary body part, primary diagnosis, "
+            "injury location, and treatment month, excluding recorded race), compared against coded-only models using paired DeLong tests and "
+            "2,000 hospital PSU bootstrap resamples."
         ),
         "abstract": (
             f"Fusion-A achieved temporal AUROC {number(primary, 'auroc')} (hospital PSU 95% CI "

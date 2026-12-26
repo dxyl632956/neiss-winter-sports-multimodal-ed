@@ -57,7 +57,7 @@ Recorded reference environment (see Supplementary Table S3b):
 - **Runtime**: Python 3.12, PyTorch 2.7.1+cu118, Transformers 4.57.6, NumPy 2.4.6, pandas 3.0.6, PyArrow 26.0.1, scikit-learn 1.8.0, SciPy 1.18.1, joblib 1.6.0, XGBoost 3.4.1, LightGBM 4.7.0, CatBoost 1.2.10, Matplotlib 3.11.2
 - **Pretrained encoder**: `emilyalsentzer/Bio_ClinicalBERT` (revision `3c22c28ae9c1619228e31dc7630645fee6081c98`)
 
-Run the pipeline in order from the repository root:
+Run scripts `01`–`07` in order from the repository root to reproduce the cleaned cohorts, trained models, summary CSV tables, figures, and local Streamlit prototype artifacts (the pinned `emilyalsentzer/Bio_ClinicalBERT` checkpoint at revision `3c22c28ae9c1619228e31dc7630645fee6081c98` downloads automatically if not cached locally):
 
 ```bash
 python src/01_ingest_clean.py
@@ -68,9 +68,9 @@ python src/04_train_multimodal.py --device cuda --threads 6
 python src/05_evaluate_explain.py --full-rebuild --device cuda --threads 6
 python src/06_plot_figures.py
 python src/07_supplementary_tables.py
-python src/08_export_bmc_submission.py
-python src/09_verify_submission.py
 ```
+
+*(Note: `src/08_export_bmc_submission.py` and `src/09_verify_submission.py` are offline manuscript typesetting and Word-export verification utilities used when the private `manuscript/` Markdown drafts are present.)*
 
 ---
 

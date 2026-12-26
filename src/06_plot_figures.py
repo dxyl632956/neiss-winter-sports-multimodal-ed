@@ -337,7 +337,7 @@ def calibration_dca():
         ax.plot(defaults.threshold, defaults.treat_all_net_benefit, lw=.95, color="#667582", ls="--")
         ax.plot(defaults.threshold, defaults.treat_none_net_benefit, lw=.95, color="#303A41", ls=":")
         bottom = float(defaults.treat_all_net_benefit.min()) * 1.03 if col == 0 else -.012
-        ax.set(xlim=(.009, .3), ylim=(bottom, .076), xlabel="Risk threshold", ylabel="Net benefit per patient" if col == 0 else "")
+        ax.set(xlim=(.009, .3), ylim=(bottom, .076), xlabel="Risk threshold", ylabel="Net benefit per ED visit" if col == 0 else "")
         ax.set_xticks([.01, .05, .1, .15, .2, .25, .30])
         ax.xaxis.set_major_formatter(PercentFormatter(1, 0))
         ax.yaxis.set_major_locator(MultipleLocator(.1 if col == 0 else .02))

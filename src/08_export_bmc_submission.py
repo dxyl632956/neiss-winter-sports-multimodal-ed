@@ -282,11 +282,13 @@ def table2(doc):
         numeric=tuple(range(1, 9)), size=8.5)
     paragraph(doc, "Development results use out-of-fold predictions. AP, average precision. AUROC, area under the "
               "receiver operating characteristic curve. Cal., logistic calibration. PPV and NPV, positive and "
-              f"negative predictive values. DeLong p values in the model rows are two-sided and paired against {primary['reference_model']}. "
+              "negative predictive values. Single-model AUROC 95% CIs in the upper rows are case-level DeLong intervals; "
+              f"DeLong p values in the model rows are two-sided and paired against {primary['reference_model']}. "
               "The revision protocol specified Fusion-A (LightGBM) as the primary multimodal estimator. Development out-of-fold "
               f"AUROC selected the primary structured comparator ({primary['reference_model']}). Fusion-A-XGB was an exploratory "
               "matched-XGBoost fusion replication. The matched LightGBM contrast held the classifier fixed. "
-              "Hospital intervals and tests use 2,000 paired PSU bootstrap resamples. The CSV also gives intervals for AP, Brier, calibration and net benefit.", "BMC Table Note")
+              "Hospital-level PSU intervals and tests (reported in the text, the continued contrast panel, and table2_cluster_bootstrap_ci.csv) "
+              "use 2,000 paired PSU bootstrap resamples. The CSV also gives intervals for AP, Brier, calibration and net benefit.", "BMC Table Note")
 
 
 PROFILE_LABELS = {
@@ -381,16 +383,22 @@ def supplementary_csv_table(doc, key):
                                    f"Sens. / Spec.\n({threshold})"), rows, (1.65, .76, .65, 1.13, .48, .56, .55, .72),
                              numeric=tuple(range(1, 8)), size=8.7)
     elif key == "S5":
-        rows, previous = [], None
+        rows, previous, has_small = [], None, False
         for row in csv_rows("table_s5_fairness_hospital_strata.csv"):
             title = (row["feature_set"], row["analysis"])
             if title != previous:
                 rows.append((f"{title[0]}, {title[1].lower()}",))
                 previous = title
-            rows.append((row["level"], f"{row['n']} / {row['events']}", metric(row, "auroc", 4), metric(row, "auprc", 4),
+            level = row["level"]
+            if row.get("small_subgroup") == "True":
+                level += "†"
+                has_small = True
+            rows.append((level, f"{row['n']} / {row['events']}", metric(row, "auroc", 4), metric(row, "auprc", 4),
                          metric(row, "brier", 4), metric(row, "calibration_in_large", 3), metric(row, "fpr", 3), metric(row, "fnr", 3)))
         three_line_table(doc, ("Stratum", "Visits / events", "AUROC", "AP", "Brier", "CITL", "FPR", "FNR"), rows,
                          (1.6, 1.0, .65, .65, .65, .65, .65, .65), numeric=tuple(range(1, 8)))
+        if has_small:
+            paragraph(doc, "† indicates fewer than 20 visits in the smaller outcome class.", "BMC Table Note")
     elif key == "S6":
         data = csv_rows("table_s6_additional_sensitivities.csv")
         sections = (
@@ -424,7 +432,7 @@ def supplementary_csv_table(doc, key):
                     if profile == "secondary_injury_ladder":
                         label = f"{row['classifier']}: {ladder_labels[row['model']]}"
                     elif profile == "with_race":
-                        label = "Including recorded race"
+                        label = "Including recorded race (vs primary race-excluded Fusion-A)"
                     if contrast:
                         model = f"{model} vs {row['reference_model']}"
                     clustered = row["ci_type"].startswith("PSU cluster")
@@ -562,6 +570,7 @@ def main():
     documents = (
         ("manuscript_draft.md", "BMC_Submission_Manuscript.docx", True),
         ("supplementary_material.md", "Additional_file_1.docx", False),
+        ("cover_letter.md", "Cover_Letter.docx", False),
     )
     for name, target, primary in documents:
         source = (MANUSCRIPT / name).read_text(encoding="utf-8")
@@ -570,10 +579,18 @@ def main():
         replace_docx(output / target, doc.save)
         print(f"Wrote {output / target}")
 
+    cover_clean = "\n\n".join(
+        re.sub(r"\*([^*]+)\*", r"\1", line)
+        for line in (MANUSCRIPT / "cover_letter.md").read_text(encoding="utf-8").splitlines()
+        if line and not line.startswith(("# ", "<!--"))
+    ) + "\n"
+    (output / "Cover_Letter.txt").write_text(cover_clean, encoding="utf-8")
+
     if output == revised.resolve():
         blocked = []
         for folder in (MANUSCRIPT, ROOT / "outputs/submission"):
             folder.mkdir(parents=True, exist_ok=True)
+            (folder / "Cover_Letter.txt").write_text(cover_clean, encoding="utf-8")
             for _, target, _ in documents:
                 destination = folder / target
                 try:
