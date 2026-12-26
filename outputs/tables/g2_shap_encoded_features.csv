@@ -1,0 +1,138 @@
+feature,feature_group,mean_abs_shap
+category__Diagnosis_64,Diagnosis,0.36081313419969097
+category__Diagnosis_57,Diagnosis,0.3321758813183111
+category__Diagnosis_53,Diagnosis,0.19566858815807622
+clinical_bert__pca2,ClinicalBERT embedding,0.18081815223204514
+clinical_bert__pca15,ClinicalBERT embedding,0.1629861342541965
+numeric__Age_Years,Age_Years,0.1622436713100554
+clinical_bert__pca11,ClinicalBERT embedding,0.1595793348908566
+category__Diagnosis_62,Diagnosis,0.15184325111237193
+clinical_bert__pca60,ClinicalBERT embedding,0.11653348137090064
+clinical_bert__pca20,ClinicalBERT embedding,0.11014393453050143
+clinical_bert__pca14,ClinicalBERT embedding,0.1051929463739661
+clinical_bert__pca0,ClinicalBERT embedding,0.10104437752741022
+category__Body_Part_30,Body_Part,0.09860722375862431
+clinical_bert__pca18,ClinicalBERT embedding,0.09629406904304072
+category__Body_Part_34,Body_Part,0.09601133784915344
+clinical_bert__pca33,ClinicalBERT embedding,0.07914552089215911
+clinical_bert__pca56,ClinicalBERT embedding,0.07810036383201334
+clinical_bert__pca24,ClinicalBERT embedding,0.07800926726135354
+clinical_bert__pca8,ClinicalBERT embedding,0.0747375930870239
+clinical_bert__pca50,ClinicalBERT embedding,0.07399451150853578
+clinical_bert__pca22,ClinicalBERT embedding,0.07311460582053907
+category__Sport_Snow skiing,Sport,0.070832739104105
+category__Body_Part_79,Body_Part,0.06573908406279588
+clinical_bert__pca9,ClinicalBERT embedding,0.0635760515836744
+clinical_bert__pca3,ClinicalBERT embedding,0.06253884568223751
+clinical_bert__pca59,ClinicalBERT embedding,0.06015232220014842
+clinical_bert__pca37,ClinicalBERT embedding,0.05742960858925622
+clinical_bert__pca42,ClinicalBERT embedding,0.05572415064701783
+category__Body_Part_81,Body_Part,0.054144098731275896
+clinical_bert__pca13,ClinicalBERT embedding,0.052856098789072894
+category__Body_Part_75,Body_Part,0.052362898097721225
+clinical_bert__pca23,ClinicalBERT embedding,0.05051226311220263
+clinical_bert__pca34,ClinicalBERT embedding,0.04353384179714798
+clinical_bert__pca49,ClinicalBERT embedding,0.042591727196667255
+clinical_bert__pca44,ClinicalBERT embedding,0.04134796675539139
+clinical_bert__pca48,ClinicalBERT embedding,0.04003354776326206
+clinical_bert__pca4,ClinicalBERT embedding,0.03877188107970227
+category__Body_Part_36,Body_Part,0.03682195950501742
+clinical_bert__pca45,ClinicalBERT embedding,0.035357706488049145
+clinical_bert__pca17,ClinicalBERT embedding,0.03447488955605809
+category__Diagnosis_59,Diagnosis,0.03347387081630914
+clinical_bert__pca47,ClinicalBERT embedding,0.0331389283246292
+clinical_bert__pca28,ClinicalBERT embedding,0.03306795188254149
+clinical_bert__pca26,ClinicalBERT embedding,0.032101464538758784
+category__Body_Part_31,Body_Part,0.030858234733708016
+clinical_bert__pca19,ClinicalBERT embedding,0.030580508563387513
+clinical_bert__pca35,ClinicalBERT embedding,0.027915405494085235
+clinical_bert__pca53,ClinicalBERT embedding,0.027413707718777623
+clinical_bert__pca41,ClinicalBERT embedding,0.026982516478174966
+clinical_bert__pca40,ClinicalBERT embedding,0.025099580129456952
+clinical_bert__pca36,ClinicalBERT embedding,0.024778889705124003
+clinical_bert__pca1,ClinicalBERT embedding,0.0247716464719337
+clinical_bert__pca55,ClinicalBERT embedding,0.024271431972697446
+clinical_bert__pca61,ClinicalBERT embedding,0.024262133139911685
+clinical_bert__pca58,ClinicalBERT embedding,0.023970354884385318
+clinical_bert__pca12,ClinicalBERT embedding,0.0234300078849281
+clinical_bert__pca54,ClinicalBERT embedding,0.02250260348259731
+clinical_bert__pca6,ClinicalBERT embedding,0.02248256977181593
+category__Body_Part_92,Body_Part,0.021894338657687244
+clinical_bert__pca57,ClinicalBERT embedding,0.021859583959520857
+category__Body_Part_33,Body_Part,0.02152825647894121
+clinical_bert__pca39,ClinicalBERT embedding,0.020855887983944773
+category__Body_Part_89,Body_Part,0.020499639766150265
+category__Sport_Ice hockey,Sport,0.02024188847301851
+clinical_bert__pca46,ClinicalBERT embedding,0.019972012925305864
+clinical_bert__pca32,ClinicalBERT embedding,0.019704758053144512
+clinical_bert__pca62,ClinicalBERT embedding,0.01873301332461091
+clinical_bert__pca7,ClinicalBERT embedding,0.017793077051926925
+clinical_bert__pca31,ClinicalBERT embedding,0.01768281056988185
+clinical_bert__pca52,ClinicalBERT embedding,0.016249234976485012
+clinical_bert__pca10,ClinicalBERT embedding,0.01475643039151325
+clinical_bert__pca43,ClinicalBERT embedding,0.014644507494089859
+clinical_bert__pca29,ClinicalBERT embedding,0.014393826606540365
+clinical_bert__pca27,ClinicalBERT embedding,0.013263851732533399
+clinical_bert__pca38,ClinicalBERT embedding,0.013165037144392584
+clinical_bert__pca16,ClinicalBERT embedding,0.012834582933495237
+category__Diagnosis_71,Diagnosis,0.012391226494311566
+clinical_bert__pca51,ClinicalBERT embedding,0.012303570392092532
+clinical_bert__pca21,ClinicalBERT embedding,0.011105486401150763
+clinical_bert__pca5,ClinicalBERT embedding,0.011104894048130112
+clinical_bert__pca30,ClinicalBERT embedding,0.010616052816377959
+clinical_bert__pca63,ClinicalBERT embedding,0.006720354248340484
+clinical_bert__pca25,ClinicalBERT embedding,0.006331829520507793
+category__Month_10,Month,0.005283272276676773
+category__Month_6,Month,0.0049377281987662905
+category__Sex_1,Sex,0.004767642838774126
+category__Diagnosis_61,Diagnosis,0.0044188855395560925
+category__Body_Part_88,Body_Part,0.004050027219199261
+category__Body_Part_82,Body_Part,0.0036599952176872615
+category__Body_Part_76,Body_Part,0.00339732326450228
+category__Body_Part_35,Body_Part,0.0024748206043407883
+category__Location_0,Location,0.002019628019816956
+category__Month_3,Month,0.0019971609424372285
+category__Sport_Ice skating,Sport,0.0019915841617337868
+category__Sex_2,Sex,0.0017084952939939375
+category__Body_Part_80,Body_Part,0.0014265035044674728
+category__Location_5,Location,0.0010468063221234453
+category__Body_Part_37,Body_Part,0.0008355794324135439
+category__Month_1,Month,0.0005350415658676353
+category__Month_8,Month,0.00045991674299308
+category__Month_12,Month,0.00039814256672785116
+category__Location_9,Location,0.0003781726154854368
+category__Sex_0,Sex,0.0
+category__Sport_Snowboarding,Sport,0.0
+category__Month_9,Month,0.0
+category__Body_Part_85,Body_Part,0.0
+category__Month_7,Month,0.0
+category__Month_4,Month,0.0
+category__Month_5,Month,0.0
+category__Month_11,Month,0.0
+category__Location_8,Location,0.0
+category__Month_2,Month,0.0
+category__Diagnosis_63,Diagnosis,0.0
+category__Diagnosis_66,Diagnosis,0.0
+category__Diagnosis_65,Diagnosis,0.0
+category__Diagnosis_72,Diagnosis,0.0
+category__Diagnosis_68,Diagnosis,0.0
+category__Diagnosis_73,Diagnosis,0.0
+category__Diagnosis_74,Diagnosis,0.0
+category__Location_1,Location,0.0
+category__Location_4,Location,0.0
+category__Diagnosis_60,Diagnosis,0.0
+category__Body_Part_83,Body_Part,0.0
+category__Body_Part_77,Body_Part,0.0
+category__Body_Part_38,Body_Part,0.0
+category__Body_Part_32,Body_Part,0.0
+category__Body_Part_94,Body_Part,0.0
+category__Body_Part_93,Body_Part,0.0
+category__Body_Part_87,Body_Part,0.0
+category__Diagnosis_50,Diagnosis,0.0
+category__Diagnosis_47,Diagnosis,0.0
+category__Diagnosis_52,Diagnosis,0.0
+category__Diagnosis_51,Diagnosis,0.0
+category__Diagnosis_54,Diagnosis,0.0
+category__Diagnosis_55,Diagnosis,0.0
+category__Diagnosis_56,Diagnosis,0.0
+category__Diagnosis_58,Diagnosis,0.0

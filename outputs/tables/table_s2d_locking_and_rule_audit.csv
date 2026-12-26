@@ -1,0 +1,2 @@
+timestamp_utc,n,previous_redacted,current_redacted,changed_n,changed_audit_n,old_obs_false_hit_records,old_obs_false_hit_terms,multi_sport_n,multi_sport_percent,skiing_n,snowshoe_n,snowshoe_percent
+2026-12-09T12:44:14.780163+00:00,23067,309,303,6,0,6,"{""obstacle"": 5, ""obstruction"": 2}",119,0.5158884987211168,6740,0,0.0

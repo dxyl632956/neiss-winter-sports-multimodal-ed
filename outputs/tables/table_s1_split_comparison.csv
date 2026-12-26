@@ -1,0 +1,116 @@
+section,characteristic,level,note,development_n,development_denominator,development_percent,external_validation_n,external_validation_denominator,external_validation_percent
+Cohort and outcomes,Eligible ED visits,All,,15259,15259,100.00000000,7808,7808,100.00000000
+Cohort and outcomes,Primary non-routine disposition,Event,,971,15259,6.36345763,595,7808,7.62038934
+Cohort and outcomes,Disposition,Discharged,,14288,15259,93.63654237,7213,7808,92.37961066
+Cohort and outcomes,Disposition,Transferred,,108,15259,0.70777902,106,7808,1.35758197
+Cohort and outcomes,Disposition,Admitted,,825,15259,5.40664526,458,7808,5.86577869
+Cohort and outcomes,Disposition,Observation,,37,15259,0.24247985,29,7808,0.37141393
+Cohort and outcomes,Disposition,Fatality,,1,15259,0.00655351,2,7808,0.02561475
+Cohort and outcomes,Non-routine disposition excluding observation,Event,Denominator excludes observation.,934,15222,6.13585600,566,7779,7.27599949
+Distribution,Sport,Snow skiing,,4121,15259,27.00701226,2619,7808,33.54252049
+Distribution,Sport,Snowboarding,,3431,15259,22.48509077,1678,7808,21.49077869
+Distribution,Sport,Ice skating,,3928,15259,25.74218494,1763,7808,22.57940574
+Distribution,Sport,Ice hockey,,3779,15259,24.76571204,1748,7808,22.38729508
+Distribution,Age group (years),< 10,,1440,15259,9.43705354,619,7808,7.92776639
+Distribution,Age group (years),10-17,,6335,15259,41.51648208,2914,7808,37.32069672
+Distribution,Age group (years),18-34,,4574,15259,29.97575202,2455,7808,31.44211066
+Distribution,Age group (years),35-49,,1530,15259,10.02686939,899,7808,11.51383197
+Distribution,Age group (years),50-64,,1026,15259,6.72390065,576,7808,7.37704918
+Distribution,Age group (years),65+,,354,15259,2.31994233,344,7808,4.40573770
+Distribution,Age group (years),Unknown,,0,15259,0.00000000,1,7808,0.01280738
+Distribution,Sex,Male,,9893,15259,64.83386854,5011,7808,64.17776639
+Distribution,Sex,Female,,5365,15259,35.15957795,2789,7808,35.71977459
+Distribution,Sex,Unknown,,1,15259,0.00655351,8,7808,0.10245902
+Distribution,Recorded race,Not stated,,4403,15259,28.85510191,837,7808,10.71977459
+Distribution,Recorded race,White,,9404,15259,61.62920244,6013,7808,77.01075820
+Distribution,Recorded race,Black/African American,,498,15259,3.26364768,316,7808,4.04713115
+Distribution,Recorded race,Other,,400,15259,2.62140376,182,7808,2.33094262
+Distribution,Recorded race,Asian,,511,15259,3.34884331,415,7808,5.31506148
+Distribution,Recorded race,American Indian/Alaska Native,,30,15259,0.19660528,27,7808,0.34579918
+Distribution,Recorded race,Native Hawaiian/Pacific Islander,,13,15259,0.08519562,18,7808,0.23053279
+Distribution,Primary body region,Head or face,,4145,15259,27.16429648,2037,7808,26.08862705
+Distribution,Primary body region,Neck,,311,15259,2.03814142,144,7808,1.84426230
+Distribution,Primary body region,Torso or pelvis,,1609,15259,10.54459663,970,7808,12.42315574
+Distribution,Primary body region,Upper extremity,,5521,15259,36.18192542,2656,7808,34.01639344
+Distribution,Primary body region,Lower extremity,,3613,15259,23.67782948,1949,7808,24.96157787
+Distribution,Primary body region,Other or unspecified,,60,15259,0.39321056,52,7808,0.66598361
+Distribution,Primary diagnosis,Concussion,,1449,15259,9.49603513,699,7808,8.95235656
+Distribution,Primary diagnosis,Contusion or abrasion,,1335,15259,8.74893505,537,7808,6.87756148
+Distribution,Primary diagnosis,Dislocation,,427,15259,2.79834852,259,7808,3.31711066
+Distribution,Primary diagnosis,Fracture,,4357,15259,28.55364047,2337,7808,29.93084016
+Distribution,Primary diagnosis,Laceration,,1500,15259,9.83026411,685,7808,8.77305328
+Distribution,Primary diagnosis,Internal organ injury,,1432,15259,9.38462547,746,7808,9.55430328
+Distribution,Primary diagnosis,Strain or sprain,,2349,15259,15.39419359,935,7808,11.97489754
+Distribution,Primary diagnosis,Other/not stated (code 71),,2120,15259,13.89343994,1487,7808,19.04456967
+Distribution,Primary diagnosis,Other specific codes,,290,15259,1.90051773,123,7808,1.57530738
+Distribution,Injury location,Unknown,,916,15259,6.00301461,499,7808,6.39088115
+Distribution,Injury location,Home,,150,15259,0.98302641,39,7808,0.49948770
+Distribution,Injury location,Farm/ranch,,0,15259,0.00000000,1,7808,0.01280738
+Distribution,Injury location,Street/highway,,13,15259,0.08519562,8,7808,0.10245902
+Distribution,Injury location,Other public property,,411,15259,2.69349237,201,7808,2.57428279
+Distribution,Injury location,Mobile home,,0,15259,0.00000000,0,7808,0.00000000
+Distribution,Injury location,Industrial,,0,15259,0.00000000,0,7808,0.00000000
+Distribution,Injury location,School,,31,15259,0.20315879,10,7808,0.12807377
+Distribution,Injury location,Recreation/sports,,13738,15259,90.03211220,7050,7808,90.29200820
+Distribution,Treatment month,1,,3673,15259,24.07104004,1945,7808,24.91034836
+Distribution,Treatment month,2,,3586,15259,23.50088472,1888,7808,24.18032787
+Distribution,Treatment month,3,,1849,15259,12.11743889,988,7808,12.65368852
+Distribution,Treatment month,4,,469,15259,3.07359591,302,7808,3.86782787
+Distribution,Treatment month,5,,278,15259,1.82187561,142,7808,1.81864754
+Distribution,Treatment month,6,,226,15259,1.48109313,112,7808,1.43442623
+Distribution,Treatment month,7,,219,15259,1.43521856,84,7808,1.07581967
+Distribution,Treatment month,8,,264,15259,1.73012648,101,7808,1.29354508
+Distribution,Treatment month,9,,423,15259,2.77213448,214,7808,2.74077869
+Distribution,Treatment month,10,,683,15259,4.47604692,271,7808,3.47079918
+Distribution,Treatment month,11,,976,15259,6.39622518,418,7808,5.35348361
+Distribution,Treatment month,12,,2613,15259,17.12432007,1343,7808,17.20030738
+Distribution,Season,Winter,,9872,15259,64.69624484,5176,7808,66.29098361
+Distribution,Season,Spring,,2596,15259,17.01291041,1432,7808,18.34016393
+Distribution,Season,Summer,,709,15259,4.64643817,297,7808,3.80379098
+Distribution,Season,Fall,,2082,15259,13.64440658,903,7808,11.56506148
+Distribution,Hospital sampling stratum,C,,3096,15259,20.28966512,1256,7808,16.08606557
+Distribution,Hospital sampling stratum,S,,2260,15259,14.81093125,1800,7808,23.05327869
+Distribution,Hospital sampling stratum,M,,2319,15259,15.19758831,1093,7808,13.99846311
+Distribution,Hospital sampling stratum,L,,2048,15259,13.42158726,1458,7808,18.67315574
+Distribution,Hospital sampling stratum,V,,5536,15259,36.28022806,2201,7808,28.18903689
+Distribution,Fixed-object collision,Affirmative,,501,15259,3.28330821,315,7808,4.03432377
+Distribution,Fixed-object collision,No match,,14758,15259,96.71669179,7493,7808,95.96567623
+Distribution,Fixed-object collision,Indeterminate or unrecorded,,0,15259,0.00000000,0,7808,0.00000000
+Distribution,Person collision,Affirmative,,475,15259,3.11291697,315,7808,4.03432377
+Distribution,Person collision,No match,,14784,15259,96.88708303,7493,7808,95.96567623
+Distribution,Person collision,Indeterminate or unrecorded,,0,15259,0.00000000,0,7808,0.00000000
+Distribution,Jump or terrain park,Affirmative,,411,15259,2.69349237,268,7808,3.43237705
+Distribution,Jump or terrain park,No match,,14848,15259,97.30650763,7540,7808,96.56762295
+Distribution,Jump or terrain park,Indeterminate or unrecorded,,0,15259,0.00000000,0,7808,0.00000000
+Distribution,High-speed fall,Affirmative,,49,15259,0.32112196,49,7808,0.62756148
+Distribution,High-speed fall,No match,,15210,15259,99.67887804,7759,7808,99.37243852
+Distribution,High-speed fall,Indeterminate or unrecorded,,0,15259,0.00000000,0,7808,0.00000000
+Distribution,Helmet use,Affirmative,,813,15259,5.32800315,788,7808,10.09221311
+Distribution,Helmet use,Explicitly negative,,129,15259,0.84540271,79,7808,1.01178279
+Distribution,Helmet use,Indeterminate or unrecorded,,14317,15259,93.82659414,6941,7808,88.89600410
+Distribution,Loss of consciousness,Affirmative,,360,15259,2.35926339,182,7808,2.33094262
+Distribution,Loss of consciousness,Explicitly negative,,628,15259,4.11560391,490,7808,6.27561475
+Distribution,Loss of consciousness,Indeterminate or unrecorded,,14271,15259,93.52513271,7136,7808,91.39344262
+Missing or unknown,Age (years),Missing or unknown,,0,15259,0.00000000,1,7808,0.01280738
+Missing or unknown,Sex,Missing or unknown,,1,15259,0.00655351,8,7808,0.10245902
+Missing or unknown,Recorded race,Missing or unknown,,4403,15259,28.85510191,837,7808,10.71977459
+Missing or unknown,Sport,Missing or unknown,,0,15259,0.00000000,0,7808,0.00000000
+Missing or unknown,Primary body part,Missing or unknown,,23,15259,0.15073072,24,7808,0.30737705
+Missing or unknown,Primary diagnosis,Missing or unknown,Counts blank values only. Code 71 combines other with not stated and is tabulated above.,0,15259,0.00000000,0,7808,0.00000000
+Missing or unknown,Injury location,Missing or unknown,,916,15259,6.00301461,499,7808,6.39088115
+Missing or unknown,Treatment month,Missing or unknown,,0,15259,0.00000000,0,7808,0.00000000
+Missing or unknown,Cleaned narrative,Missing or unknown,,0,15259,0.00000000,0,7808,0.00000000
+Missing or unknown,Fixed-object collision,Missing or unknown,,0,15259,0.00000000,0,7808,0.00000000
+Missing or unknown,Person collision,Missing or unknown,,0,15259,0.00000000,0,7808,0.00000000
+Missing or unknown,Jump or terrain park,Missing or unknown,,0,15259,0.00000000,0,7808,0.00000000
+Missing or unknown,High-speed fall,Missing or unknown,,0,15259,0.00000000,0,7808,0.00000000
+Missing or unknown,Helmet use,Missing or unknown,No unambiguous affirmative or negative statement in the cleaned narrative.,14317,15259,93.82659414,6941,7808,88.89600410
+Missing or unknown,Loss of consciousness,Missing or unknown,No unambiguous affirmative or negative statement in the cleaned narrative.,14271,15259,93.52513271,7136,7808,91.39344262
+Missing or unknown,Original narrative,Blank,,0,15259,0.00000000,0,7808,0.00000000
+Supplemental archive fields,Hispanic ethnicity,Blank or unavailable,Not a predictor. Includes years where the field was unavailable and records with no entry. A blank secondary injury or product slot can indicate that it did not apply.,6744,15259,44.19686742,0,7808,0.00000000
+Supplemental archive fields,Hispanic ethnicity,Archive code 0 or 3,Not a predictor. Archive code 0 and manual code 3 are reported separately from null.,2011,15259,13.17910741,816,7808,10.45081967
+Supplemental archive fields,Alcohol involvement,Blank or unavailable,Not a predictor. Includes years where the field was unavailable and records with no entry. A blank secondary injury or product slot can indicate that it did not apply.,6744,15259,44.19686742,0,7808,0.00000000
+Supplemental archive fields,Drug involvement,Blank or unavailable,Not a predictor. Includes years where the field was unavailable and records with no entry. A blank secondary injury or product slot can indicate that it did not apply.,6744,15259,44.19686742,0,7808,0.00000000
+Supplemental archive fields,Secondary body part,Blank or unavailable,Not a predictor. Includes years where the field was unavailable and records with no entry. A blank secondary injury or product slot can indicate that it did not apply.,13933,15259,91.31004653,6384,7808,81.76229508
+Supplemental archive fields,Secondary diagnosis,Blank or unavailable,Not a predictor. Includes years where the field was unavailable and records with no entry. A blank secondary injury or product slot can indicate that it did not apply.,13933,15259,91.31004653,6384,7808,81.76229508
+Supplemental archive fields,Third product slot,Blank or unavailable,Not a predictor. Includes years where the field was unavailable and records with no entry. A blank secondary injury or product slot can indicate that it did not apply.,15242,15259,99.88859034,7789,7808,99.75665984

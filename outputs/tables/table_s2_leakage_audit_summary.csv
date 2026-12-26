@@ -1,0 +1,4 @@
+period,audit_n,audit_events,audit_non_events,initial_pass,initial_pass_with_fix,other_or_unreviewed,changed_since_reviewed_snapshot,sample_redacted_current,sample_clean_blank_current,cohort_n,cohort_redacted_current,cohort_clean_blank_current
+development,140,70,70,137,3,0,3,5,0,15259,173,0
+external_validation,60,30,30,58,2,0,2,0,0,7808,130,0
+overall,200,100,100,195,5,0,5,5,0,23067,303,0

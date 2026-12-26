@@ -1,0 +1,15 @@
+{
+  "primary_excludes_race": true,
+  "policy": "Feature set specified for revision before refitting",
+  "development": {
+    "primary": 0.8852583689596276,
+    "with_race": 0.8845293609871031,
+    "auc_delta": 0.0007290079725245091,
+    "absolute_delta_below_0_001": true
+  },
+  "temporal": {
+    "primary": 0.8935444523019244,
+    "with_race": 0.891430155869363,
+    "auc_delta": 0.0021142964325613356
+  }
+}

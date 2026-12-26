@@ -1,0 +1,29 @@
+# Raw and processed NEISS data
+data/
+*.parquet
+*.tsv
+*.xlsx
+
+# Trained binary model weights & large caches
+*.joblib
+*.pkl
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.npy
+*.npz
+outputs/models/revision/Bio_ClinicalBERT/
+outputs/models/revision/validation/
+
+# Local manuscript drafts and Word exports
+manuscript/
+outputs/submission/
+*.docx
+
+# Python & IDE caches
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+.DS_Store

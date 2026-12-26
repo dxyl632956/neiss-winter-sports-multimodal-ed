@@ -1,0 +1,4 @@
+period,n,encoder_token_limit,max_encoder_tokens,characters_q1,characters_median,characters_q3,wordpieces_q1,wordpieces_median,wordpieces_q3,truncated_n,truncated_percent,dx_n,dx_percent,diagnosis_imaging_n,diagnosis_imaging_percent
+2016–2018 (pre-expansion development),6744,160,71,59.0,74.0,95.0,16.0,21.0,27.0,0,0.0,4036,59.84578884934757,4413,65.43594306049823
+2019–2022 (post-expansion development),8515,160,116,70.0,91.0,129.0,19.0,25.0,34.0,0,0.0,8007,94.03405754550793,6190,72.6952436876101
+2023–2025 (temporal validation),7808,160,121,81.0,110.0,165.0,21.0,28.0,41.0,0,0.0,7692,98.51434426229508,5519,70.68391393442623

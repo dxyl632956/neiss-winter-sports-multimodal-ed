@@ -1,0 +1,14 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+streamlit==1.68.0
+altair==6.4.0
+numpy==2.4.6
+pandas==3.0.6
+pyarrow==26.0.1
+scipy==1.18.1
+scikit-learn==1.8.0
+joblib==1.6.0
+lightgbm==4.7.0
+torch==2.7.1+cpu; sys_platform == 'win32' or (sys_platform == 'linux' and platform_machine == 'x86_64')
+torch==2.7.1; sys_platform != 'win32' and (sys_platform != 'linux' or platform_machine != 'x86_64')
+transformers==4.57.6
+safetensors==0.8.0

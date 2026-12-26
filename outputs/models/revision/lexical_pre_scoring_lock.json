@@ -1,0 +1,79 @@
+{
+  "features": [
+    "Sex",
+    "Sport",
+    "Body_Part",
+    "Diagnosis",
+    "Location",
+    "Month",
+    "Age_Years",
+    "narrative"
+  ],
+  "platt": {
+    "slope": 1.0088040812568344,
+    "intercept": 0.19689540507478137
+  },
+  "threshold": 0.06978380134001491,
+  "folds": [
+    {
+      "fold": 1,
+      "n_fit": 10009,
+      "n_calibration": 2198,
+      "n_validation": 3052,
+      "threshold": 0.08439685493928571,
+      "platt": {
+        "slope": 0.9923486051184697,
+        "intercept": 0.17907125274878083
+      }
+    },
+    {
+      "fold": 2,
+      "n_fit": 10009,
+      "n_calibration": 2198,
+      "n_validation": 3052,
+      "threshold": 0.06175486935705397,
+      "platt": {
+        "slope": 0.9660339871467514,
+        "intercept": 0.1137087252450561
+      }
+    },
+    {
+      "fold": 3,
+      "n_fit": 10009,
+      "n_calibration": 2198,
+      "n_validation": 3052,
+      "threshold": 0.062017096633562654,
+      "platt": {
+        "slope": 1.1265313293607444,
+        "intercept": 0.3262607523807188
+      }
+    },
+    {
+      "fold": 4,
+      "n_fit": 10009,
+      "n_calibration": 2198,
+      "n_validation": 3052,
+      "threshold": 0.059638217605690345,
+      "platt": {
+        "slope": 1.0572516538588306,
+        "intercept": 0.22065483666919
+      }
+    },
+    {
+      "fold": 5,
+      "n_fit": 10010,
+      "n_calibration": 2198,
+      "n_validation": 3051,
+      "threshold": 0.08678166919217134,
+      "platt": {
+        "slope": 1.0229155954543987,
+        "intercept": 0.21622422556680376
+      }
+    }
+  ],
+  "locked_artifacts": {
+    "tfidf_svd64_lgbm.joblib": "785a2eaa06e7d2f2b4c78c9d78be4a59bff42e92688912e90735b812a794714c",
+    "tfidf_svd64_lgbm_development_oof.parquet": "93937d29793d7a796a018fa8acfed7f4651c412576d90b5c9657e7751bc57a45"
+  },
+  "locked_at_utc": "2026-12-10T15:36:38.719917+00:00"
+}
