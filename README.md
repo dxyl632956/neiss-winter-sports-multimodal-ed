@@ -2,7 +2,7 @@
 
 Reproducible analysis code, summary tables, figures, pre-scoring integrity manifests, and local research prototype for:
 
-> **Multimodal machine learning to predict non-routine emergency department disposition after winter sports injuries using structured assessment data and clinical narratives: development and temporal validation in NEISS (2016–2025)**  
+> **Incremental predictive value of clinical narratives for non-routine emergency department disposition after winter sports injuries: development and temporal validation in US NEISS records (2016–2025)**  
 > Yang Jia¹, Weiming Zhao², Sifan Zhang¹  
 > ¹ Winter Olympic College, Harbin Sport University, Harbin, 150008, China  
 > ² Tourism College, Altay Vocational and Technical College, Altay, 836599, China  
